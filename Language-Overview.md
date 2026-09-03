@@ -1,6 +1,6 @@
 # Language Overview
 
-**FML (Frags Markup Language)** is a declarative domain-specific language (DSL) engineered for orchestrating agentic LLM workflows. It bridges deterministic computation (tool calling, API piping, data filtering) with generative reasoning (context synthesis, extraction, schema-constrained structured output).
+**FML (Frags Modeling Language)** is a declarative domain-specific language (DSL) engineered for orchestrating agentic LLM workflows. It bridges deterministic computation (tool calling, API piping, data filtering) with generative reasoning (context synthesis, extraction, schema-constrained structured output).
 
 ---
 

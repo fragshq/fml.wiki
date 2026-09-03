@@ -1,6 +1,6 @@
 # Getting Started with FML
 
-This guide introduces the core concepts of **FML (Frags Markup Language)** and walks you through authoring and structuring your first agentic execution plan.
+This guide introduces the core concepts of **FML (Frags Modeling Language)** and walks you through authoring and structuring your first agentic execution plan.
 
 ---
 

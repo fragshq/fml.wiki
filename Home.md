@@ -1,6 +1,6 @@
-# FML (Frags Markup Language) Wiki
+# FML (Frags Modeling Language) Wiki
 
-Welcome to the official documentation for **FML (Frags Markup Language)**.
+Welcome to the official documentation for **FML (Frags Modeling Language)**.
 
 FML is a domain-specific orchestration language designed for building robust, multi-stage AI agent workflows. It provides a formal syntax to define structured prompts, deterministic tool integrations, complex data transformations, and strictly typed JSON outputs—optimized for frontier models such as Gemini 3 Pro.
 
